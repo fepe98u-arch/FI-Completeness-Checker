@@ -1,0 +1,10 @@
+# Local secrets
+.env
+credentials.json
+token.json
+
+# Local scratch data
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
